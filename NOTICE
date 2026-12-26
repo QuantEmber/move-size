@@ -1,0 +1,19 @@
+Move Size
+Copyright (c) 2026 QuantEmber
+
+No third-party code is bundled. The page uses no libraries; the Python package needs numpy (and pytest for the tests).
+
+Published ideas used, written here from their descriptions:
+  * Wild days cluster: R. F. Engle, Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of
+    United Kingdom Inflation, Econometrica 50(4), 1982. https://doi.org/10.2307/1912773
+  * Averages over a day, a week and a month as the forecast's parts: F. Corsi, A Simple Approximate Long-Memory Model of
+    Realized Volatility, Journal of Financial Econometrics 7(2), 2009. https://doi.org/10.1093/jjfinec/nbp001
+  * A day's size from open, high, low and close: M. B. Garman and M. J. Klass, On the Estimation of Security Price
+    Volatilities from Historical Data, The Journal of Business 53(1), 1980. https://doi.org/10.1086/296072
+  * Penalty for ranges: R. Koenker and G. Bassett, Regression Quantiles, Econometrica 46(1), 1978.
+    https://doi.org/10.2307/1913643
+  * z that allows for days that resemble their neighbours: W. K. Newey and K. D. West, Econometrica 55(3), 1987.
+    https://doi.org/10.2307/1913610
+
+The accuracy figures in docs/EVIDENCE.md were computed from exchange rates of the Federal Reserve Board (H.10) and of the
+European Central Bank, and from energy prices of the US Energy Information Administration. None of them has reviewed or endorsed this tool.
