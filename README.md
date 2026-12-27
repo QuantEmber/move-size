@@ -9,7 +9,7 @@ Bring your own daily prices. You get ranges for the coming days, and how often e
 
 ## Use it in the browser
 
-Open `app/index.html` and choose a CSV file with a date and a price column. Nothing is uploaded: the page is locked so that it can't contact any server.
+Go to https://quantember.com/move-size/ or open `app/index.html` from this repository, and choose a CSV file with a date and a price column. Nothing is uploaded: your file is read inside your browser, and the page is locked so that it can't contact any other server.
 
 ## Use it from the command line
 
@@ -45,7 +45,7 @@ The first version failed on nine currencies. This second version was then tested
 - On the European Central Bank's daily euro rates for eight currencies, a second planned test, it beat the same two rules at 1 and 5 days, and was about level with the fading average. These are largely the currencies it was tuned on, so this is weaker evidence.
 - **It went wrong for the Thai baht:** the range that should hold half the time held 33 % of the time. Prices that were once held fixed can spoil its ranges for decades: start your file after the price was set free. The tool tells you when a price stood still on many days, and when past ranges held far too seldom or far too often.
 - The first version's failure, every single price and the made-up tests are in [docs/EVIDENCE.md](docs/EVIDENCE.md).
-- Data after September 2025 has not been tried yet.
+- **Last check, one day ahead, on days never used before** (the same 20 currency and energy prices, October 2025 to December 2026, planned beforehand and run once): the 50, 80 and 95 % ranges held 49, 80 and 95 % of the time. The ranges were 2.2 % better than the last-22-days rule and 10.5 % better than the average of all past days. Over the fading average no clear gain was shown.
 
 ## How it works
 

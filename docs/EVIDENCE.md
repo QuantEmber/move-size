@@ -73,9 +73,28 @@ Across the eight, the 50 % range held 49 to 51 % of the time at 1 day and 49 to 
 | Gasoline, New York | 1986 | 7.1 % (z 6.3) | 1.9 % (z 5.2) | 51, 81, 96 | 1.00 %, 2.05 % |
 | Propane, Texas | 1992 | 9.5 % (z 6.1) | 3.7 % (z 5.6) | 51, 81, 95 | 0.67 %, 1.77 % |
 
-All prices end on 30 September 2025. Later prices were deliberately left closed, so **the last check, on data after that date, is still to do.**
+All prices in this table end on 30 September 2025. Later prices were deliberately left closed until the last check, below.
 
 **The Thai baht is a failure.** Its 50 % range held only 33 % of the time, and the last 22 days alone did better. The South African rand (38 %) and the Indian rupee (43 %) also broke their 50 % range too often. In these files the price stood still on 17, 14 and 22 % of all days, as it does when a rate is held fixed. For the baht that explains it: with the file started in July 1997 its ranges held 49, 79 and 95 % of the time. The harm lasts, because old forecasts stay in the calculation: with the full file the 50 % range still held only 36 % of the time in 2015 to 2025. For the rand and the rupee the 22-day rule broke its 50 % range just as often. The tool now prints a warning when past ranges held clearly less often than they should, also when the 50 % range is zero or held more than 65 % of the time, and a note when a price stood still on more than 10 % of the days.
+
+## Last check: days never used before
+
+All 20 prices above (8 dollar rates, 4 energy prices, 8 euro rates) from 1 October 2025 to 18-24 December 2026, about 300 days each, one day ahead. The plan was written first, the tool was not changed, and the prices were scored once.
+
+| Prices | Better than last 22 days | Better than all past days | Better than the fading average (reported only) |
+|---|---|---|---|
+| **all 20 together** | **2.2 % (z 3.7)** | **10.5 % (z 7.6)** | 0.5 % (z 1.95) |
+| 8 dollar rates | z 3.7 | z 4.5 | z 0.8 |
+| 4 energy prices | z 1.9 | z 2.5 | z 1.1 |
+| 8 euro rates | z 3.6 | z 7.7 | z 1.6 |
+
+The bar was z 1.64 against both plain rules, because this repeats a result that had passed 4.32 before. The 50, 80 and 95 % ranges held 49.3, 80.4 and 95.4 % of the time.
+
+- Without the euro rates, largely the currencies the tool was tuned on: z 2.5 and 4.9.
+- **The gain over the fading average is not clear.** 18 % of earlier stretches of this length scored as high, while the long-run gain was 0.1 %.
+- Weak spots: the Thai baht again (its 50 % range held 39 % of the time) and gasoline, where the 22-day rule did better. It was also slightly ahead for the baht and for heating oil.
+
+**No peeking.** On the same 20 prices up to September 2025, the future was cut off or replaced with nonsense, 480 times. No forecast changed, beyond rounding in the last of 16 digits. A version made to peek one day ahead was caught in all 472 checks where peeking could change anything.
 
 ## The first version failed
 
